@@ -2,7 +2,7 @@
 
 [UpHere](https://uphere.space/)
 
-[KeepTrack](https://keeptrack.space/)
+[KeepTrack](https://keeptrack.space/) - maintained by [Theodore Kruczek](https://github.com/thkruz/)
 
 [ISS Viewer](https://issviewer.com)
 

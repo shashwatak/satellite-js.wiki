@@ -2,8 +2,6 @@
 
 [UpHere](https://uphere.space/)
 
-[The Humanity Star](https://www.thehumanitystar.com/)
-
 [KeepTrack](https://keeptrack.space/)
 
 [ISS Viewer](https://issviewer.com)
